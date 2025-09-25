@@ -1,0 +1,10 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=League+Script&family=Mozilla+Text:wght@200..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Playwrite+HU&display=swap");
+@import "tailwindcss";
+
+* {
+  font-family: outfit;
+}
+
+grid-temp-responsive {
+  grid-template-columns: repeat(autofit, minmax(250px, 1fr));
+}
